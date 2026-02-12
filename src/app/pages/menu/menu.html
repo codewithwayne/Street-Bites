@@ -1,0 +1,297 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">STREET <span>BITES</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Locations</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a [routerLink]="[]" fragment="order-form" class="btn btn-warning fw-bold px-4">Order Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="menu-header text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Full Street Menu</h1>
+            <p class="lead">Freshly made, every single time.</p>
+        </div>
+    </header>
+
+    <section class="container py-5">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1628102476625-5942742932a9?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">The OG Smocha</h5>
+                        <p class="text-muted small">A soft chapati wrap with a smoky beef sausage and fresh kachumbari.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 70</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1642971343765-680c1f600465?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Street Rolex</h5>
+                        <p class="text-muted small">Two eggs fried with veggies, wrapped in a soft chapati.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 100</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1601050690597-df056fb4ce7c?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Crispy Bhajia</h5>
+                        <p class="text-muted small">Potato slices in seasoned gram flour batter.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 150</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1541048611020-0939c74e1046?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Smokie Pasua</h5>
+                        <p class="text-muted small">Smoked sausage split and filled with kachumbari.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 40</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Mayai Pasua</h5>
+                        <p class="text-muted small">Two boiled eggs topped with fresh salsa and salt.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 50</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Mihogo (Cassava)</h5>
+                        <p class="text-muted small">Fried cassava chunks with pili pili and lime.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 80</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1601050690597-df056fb4ce7c?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Beef Samosa</h5>
+                        <p class="text-muted small">Three triangular pockets of spiced minced beef.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 90</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">African Sausage</h5>
+                        <p class="text-muted small">Authentic grilled mutura served with kachumbari.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 100</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1573016605511-7389146f827a?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Chips Mwitu</h5>
+                        <p class="text-muted small">Rough-cut street fries seasoned with salt and vinegar.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 100</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1589647363585-f4a7d3877b10?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Viazi Karai</h5>
+                        <p class="text-muted small">Boiled potatoes coated in yellow batter and deep-fried.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 120</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1581446450592-807769532470?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Swahili Mandazi</h5>
+                        <p class="text-muted small">Two fluffy, spiced breakfast doughnuts.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 40</span>
+                            <a href="#order-form" class="btn btn-outline-dark btn-sm">Add to Order</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="food-img card-img-top" style="background-image: url('https://images.unsplash.com/photo-1585109649139-366815a0d713?q=80&w=500');"></div>
+                    <div class="card-body">
+                        <h5 class="fw-bold">Masala Chips</h5>
+                        <p class="text-muted small">Fries tossed in a thick, spicy tomato-based gravy.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="h5 mb-0 text-success fw-bold">KSh 200</span>
+                            <button (click)="scrollToOrderForm()" class="btn btn-outline-dark btn-sm">
+  Add to Order
+</button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order-form" class="py-5 bg-white">
+    <div class="container">
+        <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <mat-card class="shadow p-4">
+            <mat-card-header class="d-block text-center">
+                <mat-card-title class="fw-bold">Place Your Order</mat-card-title>
+                <mat-card-subtitle class="text-muted">
+                Fill in the details and we'll text you when it's ready!
+                </mat-card-subtitle>
+            </mat-card-header>
+
+            <mat-card-content>
+                <form class="d-grid gap-3">
+                <!-- Name -->
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Your Name</mat-label>
+                    <input matInput placeholder="e.g. Juma" required />
+                </mat-form-field>
+
+                <!-- Select bite -->
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Select Your Bite</mat-label>
+                    <mat-select>
+                    <mat-option value="smocha">The OG Smocha</mat-option>
+                    <mat-option value="rolex">Street Rolex</mat-option>
+                    <mat-option value="mayai">Mayai Pasua</mat-option>
+                    <mat-option value="viazi">Viazi Karai</mat-option>
+                    <mat-option value="mandazi">Swahili Mandazi</mat-option>
+                    <mat-option value="masala">Masala Chips</mat-option>
+                    <mat-option value="mwitu">Chips Mwitu</mat-option>
+                    <mat-option value="sausage">African Sausage</mat-option>
+                    <mat-option value="mihogo">Mihogo (Cassava)</mat-option>
+                    <mat-option value="smokie">Smokie Pasua</mat-option>
+                    <mat-option value="bhajia">Crispy Bhajia</mat-option>
+                    </mat-select>
+                </mat-form-field>
+
+                <!-- Quantity -->
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Quantity</mat-label>
+                    <input matInput type="number" min="1" value="1" />
+                </mat-form-field>
+
+                <!-- Notes -->
+                <mat-form-field appearance="outline" class="w-100">
+                    <mat-label>Special Instructions</mat-label>
+                    <textarea matInput rows="3" placeholder="Extra Pili Pili?"></textarea>
+                </mat-form-field>
+
+                <!-- Submit -->
+                <button mat-raised-button color="primary" type="submit" class="w-100 fw-bold py-2">
+                    Send Order
+                </button>
+                </form>
+            </mat-card-content>
+            </mat-card>
+
+        </div>
+        </div>
+    </div>
+    </section>
+
+
+    <footer class="bg-dark text-white pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="fw-bold mb-3 navbar-brand">STREET <span>BITES</span></h4>
+                    <p class="text-secondary small">Bringing the best Kenyan street flavors to your neighborhood. Fresh, fast, and bold.</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5 class="fw-bold mb-3">Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-secondary text-decoration-none">Home</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Our Menu</a></li>
+                        <li><a href="#" class="text-secondary text-decoration-none">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">Hours</h5>
+                    <p class="text-secondary mb-1">Mon - Thu: 11am - 10pm</p>
+                    <p class="text-secondary mb-1">Fri - Sat: 11am - Midnight</p>
+                    <p class="text-secondary mb-1">Sunday: Closed</p>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3">Find Us</h5>
+                    <p class="text-secondary mb-1">Siwaka Plaza, Nairobi</p>
+                    <p class="text-secondary">+254 704 883 105</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center text-secondary small mb-0">&copy; 2026 Street Bites</p>
+        </div>
+    </footer>

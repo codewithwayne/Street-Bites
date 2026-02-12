@@ -1,0 +1,148 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">STREET <span>BITES</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link active" routerLink="/home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" routerLink="/menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <a routerLink="/menu" fragment="order-form" class="btn btn-warning fw-bold px-4">Order Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero text-center text-md-start">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7">
+                    <h1 class="display-2 fw-extrabold mb-3">BOLD FLAVORS.<br><span style="color: var(--brand-yellow)">STREET PRICES.</span></h1>
+                    <p class="lead mb-4 fs-4">Experience Kenya's best street food, crafted with fresh local ingredients and the heart of the city.</p>
+                    <a href="#menu" class="btn btn-warning btn-lg fw-bold px-5 py-3 shadow">View Menu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="https://images.unsplash.com/photo-1565123409695-7b5ef63a2efb?q=80&w=800" alt="Street Food" class="img-fluid rounded-4 shadow-lg">
+                </div>
+                <div class="col-md-6 ps-md-5">
+                    <h6 class="text-warning fw-bold text-uppercase">Our Story</h6>
+                    <h2 class="display-5 fw-bold mb-4">The Heart of Kenyan Streets</h2>
+                    <p class="text-muted fs-5">Street Bites Kenya started with a simple mission: to elevate the humble street food experience without losing its soul. From the smoky corners of Siwaka to your doorstep.</p>
+                    <p class="text-muted mb-4">Every Smocha, Rolex, and Bhajia we serve is made using farm-fresh ingredients and secret spice blends that have been passed down through generations of street chefs.</p>
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <h4 class="fw-bold mb-0">100%</h4>
+                            <small class="text-muted">Local Ingredients</small>
+                        </div>
+                        <div class="col-6">
+                            <h4 class="fw-bold mb-0">50k+</h4>
+                            <small class="text-muted">Happy Bites served</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Popular Bites</h2>
+                <p class="text-secondary">The fan favorites you can't resist.</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card bg-secondary bg-opacity-10 h-100 text-white">
+                        <div class="food-img rounded-top" style="background-image: url('https://images.unsplash.com/photo-1628102476625-5942742932a9?q=80&w=500');"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h4 class="fw-bold">The OG Smocha</h4>
+                                <span class="text-warning fw-bold">KSh 70</span>
+                            </div>
+                            <p class="text-secondary small">Soft chapati, smoked beef sausage, and a generous heap of fresh kachumbari.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-secondary bg-opacity-10 h-100 text-white">
+                        <div class="food-img rounded-top" style="background-image: url('https://images.unsplash.com/photo-1642971343765-680c1f600465?q=80&w=500');"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h4 class="fw-bold">Street Rolex</h4>
+                                <span class="text-warning fw-bold">KSh 100</span>
+                            </div>
+                            <p class="text-secondary small">Two eggs fried into a fresh chapati with tomatoes, onions, and cabbage.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card bg-secondary bg-opacity-10 h-100 text-white">
+                        <div class="food-img rounded-top" style="background-image: url('https://images.unsplash.com/photo-1601050690597-df056fb4ce7c?q=80&w=500');"></div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <h4 class="fw-bold">Crispy Bhajia</h4>
+                                <span class="text-warning fw-bold">KSh 150</span>
+                            </div>
+                            <p class="text-secondary small">Thinly sliced potato fritters in seasoned gram flour and deep-fried.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a routerLink="/menu" class="btn btn-outline-warning btn-lg px-5">Browse Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-5 pb-3 border-top border-secondary">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h3 class="fw-bold mb-3 navbar-brand">STREET <span>BITES</span></h3>
+                    <p class="text-secondary">Bringing the best Kenyan street flavors to your neighborhood. Fresh, fast, and bold.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="fs-4">FB</a>
+                        <a href="#" class="fs-4">IG</a>
+                        <a href="#" class="fs-4">TW</a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#">Locations</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Operating Hours</h5>
+                    <p class="text-secondary mb-1">Mon - Thu: 11am - 10pm</p>
+                    <p class="text-secondary mb-1">Fri - Sat: 11am - Midnight</p>
+                    <p class="text-secondary">Sunday: Closed</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">Visit Us</h5>
+                    <p class="text-secondary mb-1">Siwaka Plaza, Nairobi</p>
+                    <p class="text-secondary">Phone: +254 704 883 105</p>
+                </div>
+            </div>
+            <hr class="mt-5 mb-4 border-secondary">
+            <div class="text-center">
+                <p class="text-secondary small">&copy; 2026 Street Bites Kenya. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
